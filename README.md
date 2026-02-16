@@ -7,6 +7,7 @@ A collection of skills for [Claude Code](https://docs.anthropic.com/en/docs/clau
 | Skill | Description |
 |-------|-------------|
 | [fossflow-diagrams](skills/fossflow-diagrams/SKILL.md) | Generate isometric architecture diagrams using the FossFLOW/Isoflow compact JSON format |
+| [exegol-pentest](skills/exegol-pentest/SKILL.md) | Manage Exegol pentest environments for offensive security engagements |
 
 ## Installation
 
